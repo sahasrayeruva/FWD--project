@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>CampusCarpool · Hyderabad student rides</title>
+    <!-- Tailwind + Font Awesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- top app bar -->
+    <header class="bg-white/70 backdrop-blur-sm sticky top-0 z-30 border-b border-green-100 shadow-xs">
+        <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-car-side text-2xl text-green-600"></i>
+                <span class="font-bold text-xl text-gray-800">Campus<span class="text-blue-600">Carpool</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <a href="#" data-page="home" class="nav-link text-gray-700 hover:text-green-600 transition">Home</a>
+                <a href="#" data-page="find" class="nav-link text-gray-700 hover:text-green-600 transition">Find ride</a>
+                <a href="#" data-page="offer" class="nav-link text-gray-700 hover:text-green-600 transition">Offer ride</a>
+                <a href="#" data-page="dashboard" class="nav-link text-gray-700 hover:text-green-600 transition">Dashboard</a>
+                <a href="#" data-page="login" class="nav-link text-gray-700 hover:text-green-600 transition">Sign in</a>
+            </div>
+            <div class="flex md:hidden items-center gap-2">
+                <i class="fa-solid fa-bars text-2xl text-gray-600"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-6 pb-24 md:pb-10">
+        <!-- HOME PAGE -->
+        <section id="home-page" class="page active-page">
+            <div class="hero-pattern rounded-3xl p-6 md:p-10 mb-10 border border-blue-100 shadow-sm">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-gray-800 leading-tight"><span class="text-green-600">CampusCarpool</span> – Smart Ride Sharing for Students</h1>
+                <p class="text-lg md:text-xl text-gray-600 mt-4 max-w-2xl">Share rides with fellow Hyderabad students. Save fuel, reduce traffic, earn credits. Verified by college ID.</p>
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <button id="find-ride-hero" class="bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-full font-semibold shadow-md shadow-green-200 flex items-center gap-2"><i class="fa-solid fa-magnifying-glass"></i> Find a Ride</button>
+                    <button id="offer-ride-hero" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold shadow-md shadow-blue-200 flex items-center gap-2"><i class="fa-regular fa-hand-peace"></i> Offer a Ride</button>
+                </div>
+            </div>
+
+            <!-- stats -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+                <div class="stat-card bg-white rounded-2xl p-5 border-l-4 border-green-400 shadow-sm"><i class="fa-solid fa-map-pin text-green-500 text-xl"></i><div class="text-2xl font-bold mt-2">35%</div><div class="text-gray-500">less campus traffic</div></div>
+                <div class="stat-card bg-white rounded-2xl p-5 border-l-4 border-blue-400 shadow-sm"><i class="fa-solid fa-coins text-blue-500 text-xl"></i><div class="text-2xl font-bold mt-2">60%</div><div class="text-gray-500">fuel cost saved</div></div>
+                <div class="stat-card bg-white rounded-2xl p-5 border-l-4 border-emerald-400 shadow-sm"><i class="fa-solid fa-leaf text-emerald-500 text-xl"></i><div class="text-2xl font-bold mt-2">5.2 tons</div><div class="text-gray-500">CO₂ reduced monthly</div></div>
+            </div>
+
+            <!-- testimonials + footer preview -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm mb-8">
+                <h2 class="text-xl font-semibold mb-4 flex items-center gap-2"><i class="fa-regular fa-message text-green-500"></i> Student voices</h2>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-gray-50 p-4 rounded-xl"><i class="fa-solid fa-quote-left text-blue-300"></i><p class="italic">“From Gachibowli to JNTU every day – saved 800₹ this month!”</p><div class="flex items-center gap-2 mt-2"><span class="font-medium">– Priya, BITS Hyd</span><span class="badge-verified text-xs px-2 py-0.5 rounded-full"><i class="fa-regular fa-circle-check"></i> verified</span></div></div>
+                    <div class="bg-gray-50 p-4 rounded-xl"><i class="fa-solid fa-quote-left text-blue-300"></i><p class="italic">“Love the credit system and safety alerts. My parents are relaxed.”</p><div class="flex items-center gap-2 mt-2"><span class="font-medium">– Rohan, IIT Hyderabad</span><span class="badge-verified text-xs px-2 py-0.5 rounded-full"><i class="fa-regular fa-circle-check"></i> verified</span></div></div>
+                </div>
+            </div>
+
+            <!-- footer inside home -->
+            <footer class="border-t pt-6 text-sm text-gray-500 flex flex-wrap justify-between">
+                <span>© 2026 CampusCarpool – Hyderabad</span>
+                <span class="space-x-4"><i class="fa-brands fa-whatsapp"></i> <i class="fa-brands fa-instagram"></i> <i class="fa-regular fa-envelope"></i></span>
+            </footer>
+        </section>
+
+        <!-- LOGIN PAGE -->
+        <section id="login-page" class="page">
+            <div class="max-w-md mx-auto bg-white rounded-2xl shadow-md p-6 border-t-4 border-green-400">
+                <h2 class="text-2xl font-bold flex items-center gap-2"><i class="fa-regular fa-id-card text-blue-500"></i> Student access</h2>
+                <p class="text-sm text-gray-500 mb-5">College email & ID required</p>
+                <div class="space-y-4">
+                    <input type="email" placeholder="your.name@college.edu.in" class="w-full border p-3 rounded-xl bg-gray-50">
+                    <input type="text" placeholder="Student ID (e.g., 22CS0101)" class="w-full border p-3 rounded-xl bg-gray-50">
+                    <input type="password" placeholder="Password" class="w-full border p-3 rounded-xl bg-gray-50">
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2"><i class="fa-regular fa-paper-plane"></i> Verify & sign up</button>
+                    <div class="relative my-4"><div class="absolute inset-0 flex items-center"><div class="w-full border-t"></div></div><div class="relative flex justify-center text-sm"><span class="bg-white px-2 text-gray-400">or</span></div></div>
+                    <button class="w-full bg-white border border-gray-300 hover:bg-gray-100 py-3 rounded-xl flex items-center justify-center gap-2"><i class="fa-brands fa-google text-red-500"></i> Continue with Google (college only)</button>
+                </div>
+                <p class="text-xs text-gray-400 mt-6 text-center">By signing in you agree to college verified usage.</p>
+            </div>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard-page" class="page">
+            <div class="flex items-center gap-3 mb-5"><i class="fa-solid fa-circle-user text-4xl text-blue-500"></i><div><h2 class="text-xl font-bold">Hey, Nikhil!</h2><div class="flex items-center gap-2"><span class="bg-yellow-100 text-yellow-700 px-3 py-0.5 rounded-full text-sm">★ 4.8 trust score</span><span class="badge-verified px-3 py-0.5 rounded-full text-sm"><i class="fa-regular fa-circle-check"></i> ID verified</span></div></div></div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="bg-white p-5 rounded-xl shadow-sm"><h3 class="font-semibold flex gap-2"><i class="fa-regular fa-calendar"></i> Upcoming rides</h3>
+                        <div class="mt-3 border-l-2 border-green-300 pl-3"><p class="font-medium">Today 5:30pm · Gachibowli → JNTU</p><p class="text-sm text-gray-500">with Anjali (★4.9) · 2 seats left</p></div>
+                        <div class="mt-3 border-l-2 border-blue-300 pl-3"><p class="font-medium">Tomorrow 8:15am · My hostel → IIT Hyd</p><p class="text-sm text-gray-500">driver: Rohan · 1 seat · 12 credits</p></div>
+                    </div>
+                    <div class="bg-white p-5 rounded-xl shadow-sm"><h3 class="font-semibold flex gap-2"><i class="fa-regular fa-bell"></i> Notifications</h3>
+                        <p class="text-sm py-1">🔔 Ride request accepted by Karthik (OU)</p>
+                        <p class="text-sm py-1">🔔 50 credits bonus – complete 3 this week</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="bg-gradient-to-br from-green-50 to-blue-50 p-4 rounded-xl"><h4 class="font-medium flex items-center gap-2"><i class="fa-regular fa-star"></i> Suggested companions</h4><div class="mt-2 text-sm">▪ Meghana – same route (MGIT)<br>▪ Sameer – JNTUH, 8am rides</div></div>
+                    <div class="bg-white p-4 rounded-xl border"><div class="flex items-center gap-2 text-amber-600"><i class="fa-solid fa-medal"></i><span class="font-medium">Your badges</span></div><div class="flex gap-2 mt-2"><span class="bg-green-100 px-3 py-1 rounded-full text-xs">🌱 Eco newbie</span><span class="bg-blue-100 px-3 py-1 rounded-full text-xs">🚌 Hyd explorer</span></div></div>
+                    <div class="bg-gray-50 p-3 rounded-lg flex items-center justify-between"><span><i class="fa-regular fa-credit-card text-blue-500"></i> Campus credits</span><span class="font-bold text-xl">245</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FIND A RIDE PAGE -->
+        <section id="find-page" class="page">
+            <h2 class="text-2xl font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-map-location-dot text-green-600"></i> Find a ride</h2>
+            <div class="bg-white p-4 rounded-xl shadow-sm grid grid-cols-1 md:grid-cols-4 gap-3 mb-5">
+                <input type="text" placeholder="Pickup (e.g., my hostel)" class="border p-2 rounded-lg text-sm">
+                <input type="text" placeholder="Destination (college)" class="border p-2 rounded-lg text-sm">
+                <input type="time" class="border p-2 rounded-lg text-sm" value="17:30">
+                <button class="bg-blue-600 text-white rounded-lg px-4 py-2 text-sm font-medium"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-5">
+                <div class="mock-map h-64 lg:h-auto relative bg-blue-100 rounded-2xl border">
+                    <div class="absolute top-5 left-10 map-dot"></div><span class="absolute top-3 left-16 text-xs bg-white px-1">Gachibowli</span>
+                    <div class="absolute bottom-12 right-16 map-dot bg-green-600"></div><span class="absolute bottom-24 right-20 text-xs bg-white px-1">JNTU</span>
+                    <div class="route-line"></div>
+                    <div class="absolute bottom-6 left-6 bg-white/80 text-xs p-1 rounded-full px-3"><i class="fa-regular fa-clock"></i> 5:30pm • 3 rides</div>
+                </div>
+                <div class="space-y-3 max-h-96 overflow-y-auto pr-1">
+                    <div class="bg-white rounded-xl p-4 border-l-4 border-green-400"><div class="flex justify-between"><div><span class="font-medium">Gachibowli → JNTU</span><span class="text-sm block">⏰ 5:45pm • 2 seats</span></div><span class="text-blue-600 font-bold">18 cr</span></div><div class="flex items-center gap-3 mt-2"><i class="fa-regular fa-circle-user"></i> <span class="text-sm">Priya K. ★4.9</span> <span class="badge-verified text-xs px-2 py-0.5 rounded-full">verified</span><button class="ml-auto bg-green-100 text-green-800 px-4 py-1 rounded-full text-sm">Join</button></div></div>
+                    <div class="bg-white rounded-xl p-4 border-l-4 border-blue-400"><div class="flex justify-between"><div><span class="font-medium">Kukatpally → BITS Hyd</span><span class="text-sm block">⏰ 7:20am • 1 seat</span></div><span class="text-blue-600 font-bold">22 cr</span></div><div class="flex items-center gap-3 mt-2"><i class="fa-regular fa-circle-user"></i> <span class="text-sm">Arjun M. ★4.7</span> <span class="badge-verified text-xs px-2 py-0.5 rounded-full">verified</span><button class="ml-auto bg-green-100 text-green-800 px-4 py-1 rounded-full text-sm">Join</button></div></div>
+                    <div class="bg-white rounded-xl p-4 border-l-4 border-green-400"><div class="flex justify-between"><div><span class="font-medium">My hostel → OU campus</span><span class="text-sm block">⏰ 8:00am • 3 seats</span></div><span class="text-blue-600 font-bold">15 cr</span></div><div class="flex items-center gap-3 mt-2"><i class="fa-regular fa-circle-user"></i> <span class="text-sm">Nitya S. ★4.8</span> <span class="badge-verified text-xs px-2 py-0.5 rounded-full">verified</span><button class="ml-auto bg-green-100 text-green-800 px-4 py-1 rounded-full text-sm">Join</button></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OFFER A RIDE PAGE -->
+        <section id="offer-page" class="page">
+            <h2 class="text-2xl font-bold mb-5 flex items-center gap-2"><i class="fa-solid fa-hand-holding-heart text-blue-600"></i> Offer a ride</h2>
+            <div class="bg-white rounded-2xl p-5 shadow-sm max-w-2xl">
+                <div class="grid gap-4">
+                    <input type="text" placeholder="Pickup point (e.g., My hostel, Gachibowli)" class="border p-3 rounded-xl bg-gray-50">
+                    <input type="text" placeholder="Destination (college / area)" class="border p-3 rounded-xl bg-gray-50">
+                    <div class="grid grid-cols-2 gap-3">
+                        <input type="datetime-local" class="border p-3 rounded-xl bg-gray-50">
+                        <input type="number" placeholder="Seats (1-4)" class="border p-3 rounded-xl bg-gray-50">
+                    </div>
+                    <input type="text" placeholder="Estimated fuel cost (credits) – optional" class="border p-3 rounded-xl bg-gray-50">
+                    <button class="bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl font-semibold"><i class="fa-regular fa-check-circle"></i> Publish ride</button>
+                </div>
+                <p class="text-xs text-gray-400 mt-4"><i class="fa-regular fa-circle-info"></i> Ride will be visible to verified students only.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- mobile bottom navigation -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 mobile-bottom-nav border-t border-gray-200 flex justify-around items-center py-2 text-xs text-gray-500 z-40">
+        <a href="#" data-page="home" class="nav-link flex flex-col items-center"><i class="fa-solid fa-house text-xl"></i><span>Home</span></a>
+        <a href="#" data-page="find" class="nav-link flex flex-col items-center"><i class="fa-solid fa-magnifying-glass text-xl"></i><span>Find</span></a>
+        <a href="#" data-page="offer" class="nav-link flex flex-col items-center"><i class="fa-solid fa-plus-circle text-xl text-green-600"></i><span>Offer</span></a>
+        <a href="#" data-page="dashboard" class="nav-link flex flex-col items-center"><i class="fa-solid fa-chart-simple text-xl"></i><span>Me</span></a>
+        <a href="#" data-page="login" class="nav-link flex flex-col items-center"><i class="fa-solid fa-arrow-right-to-bracket text-xl"></i><span>Login</span></a>
+    </nav>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

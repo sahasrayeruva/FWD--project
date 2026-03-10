@@ -1,0 +1,71 @@
+* {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.bg-brand-gradient {
+    background: linear-gradient(145deg, #ecfdf5 0%, #eff6ff 100%);
+}
+
+.hero-pattern {
+    background-color: #f0f9ff;
+    background-image: radial-gradient(#3b82f6 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+}
+
+.stat-card {
+    transition: all 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+}
+
+.mobile-bottom-nav {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255,255,255,0.85);
+}
+
+.page {
+    display: none;
+}
+
+.page.active-page {
+    display: block;
+}
+
+.badge-verified {
+    background-color: #bfdbfe;
+    color: #1e40af;
+}
+
+.mock-map {
+    background: #d9eaf5;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="%23a0c8e0"><path d="M0,0 L200,0 L200,150 L0,150 Z" /><circle cx="50" cy="40" r="6" fill="%233b82f6"/><circle cx="140" cy="100" r="6" fill="%2310b981"/></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+.map-dot {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    background: #3b82f6;
+    border: 2px solid white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.route-line {
+    position: absolute;
+    height: 3px;
+    background: repeating-linear-gradient(90deg, #10b981, #10b981 8px, transparent 8px, transparent 12px);
+    width: 100px;
+    transform: rotate(25deg);
+    top: 70px;
+    left: 60px;
+    opacity: 0.7;
+}
